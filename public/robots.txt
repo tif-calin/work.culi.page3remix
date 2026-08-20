@@ -1,0 +1,7 @@
+# https://www.robotstxt.org/robotstxt.html
+# https://contentsignals.org/
+
+User-agent: *
+Content-signal: search=yes,ai-train=no
+Allow: /
+Disallow: /api/
