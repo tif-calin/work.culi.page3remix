@@ -1,5 +1,3 @@
-<!-- TODO(boot): add contributer guidelines https://mozillascience.github.io/working-open-workshop/contributing/ -->
-
 ## documentation
 
 Recommended reading:

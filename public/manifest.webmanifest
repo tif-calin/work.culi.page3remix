@@ -1,7 +1,6 @@
 {
-  "// TODO(boot):": "Choose name, short_name, and colors. See: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json",
-  "short_name": "CuliBoot",
-  "name": "CuliBoot | Culi Goto Boot Proj",
+  "short_name": "Calin Tif",
+  "name": "Calin Tif — Software Engineer",
   "icons": [
     {
       "src": "favicon.ico",
@@ -21,6 +20,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#223333",
-  "background_color": "#fafafa"
+  "theme_color": "#f3e9c6",
+  "background_color": "#f3e9c6"
 }

@@ -1,8 +1,7 @@
 {
-  "// TODO(boot)": "update name, url, and version",
-  "name": "culiboot",
-  "url": "https://github.com/tif-calin/culiboot",
-  "version": "0.2.2",
+  "name": "work.culi.page3remix",
+  "url": "https://github.com/tif-calin/work.culi.page3remix",
+  "version": "0.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
